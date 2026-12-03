@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "categories": {
+    "terrible": {
+      "sounds": {
+        "faaah": {
+          "file": "sounds/terrible/faaah.ogg",
+          "sha256": "6da979b4177aee18dc6103cc1c257e80caf0f26d6664bfb701e34df70ccec300",
+          "bytes": 21290,
+          "durationMs": 1825,
+          "gifs": {
+            "the_office_no": 3,
+            "confused_little_girl": 2,
+            "aura_peak": 1
+          }
+        },
+        "im_shitting": {
+          "file": "sounds/terrible/im_shitting.ogg",
+          "sha256": "96647609c70c62b41ac17944735968baee726f3dcb7850f4479df906ef273570",
+          "bytes": 82280,
+          "durationMs": 8777,
+          "gifs": {
+            "confused_little_girl": 3,
+            "the_office_no": 2,
+            "aura_peak": 1
+          }
+        },
+        "say_wallahi": {
+          "file": "sounds/terrible/say_wallahi.ogg",
+          "sha256": "da7d63136f2ea2725e6b6a80c29a5b8db726fd72621228187db1e06a5274c8fa",
+          "bytes": 24538,
+          "durationMs": 1995,
+          "gifs": {
+            "speed_wallahi": 5,
+            "aura_peak": 1
+          }
+        },
+        "wasted_sfx": {
+          "file": "sounds/terrible/wasted_sfx.ogg",
+          "sha256": "759183f7bcbc16e98e21ecaa2ea77725846b9efb10fb278d111572dc83b2e31e",
+          "bytes": 61860,
+          "durationMs": 6920,
+          "gifs": {
+            "wasted": 5,
+            "the_office_no": 1
+          }
+        }
+      },
+      "gifs": {
+        "aura_peak": {
+          "file": "gifs/terrible/aura_peak.gif",
+          "sha256": "1fcdfef70871bf736fd96909ef253b3a4d117155809b30f68cbd5986edbec73f",
+          "bytes": 1152543,
+          "width": 114,
+          "height": 200,
+          "durationMs": 5340
+        },
+        "confused_little_girl": {
+          "file": "gifs/terrible/confused_little_girl.gif",
+          "sha256": "58752361221dd129acaaab9ebd5e83a6094a657932671006cc06cc940c95f3d7",
+          "bytes": 585024,
+          "width": 190,
+          "height": 200,
+          "durationMs": 2140
+        },
+        "speed_wallahi": {
+          "file": "gifs/terrible/speed_wallahi.gif",
+          "sha256": "cf29a958eab6e3d8841a20bc39250583ec1f1b0dfac0f92352ac07290b7d250f",
+          "bytes": 981273,
+          "width": 200,
+          "height": 196,
+          "durationMs": 2270
+        },
+        "the_office_no": {
+          "file": "gifs/terrible/the_office_no.gif",
+          "sha256": "8e190081797ec9fc4d56d40157086c1911d249f2077e28ad46f0f7106d740511",
+          "bytes": 318223,
+          "width": 240,
+          "height": 196,
+          "durationMs": 1540
+        },
+        "wasted": {
+          "file": "gifs/terrible/wasted.gif",
+          "sha256": "39db7da19a14b2b6937cbe634228f7c14ceb72a1a3db033952ab63d39cf5e2d3",
+          "bytes": 844924,
+          "width": 220,
+          "height": 194,
+          "durationMs": 7300
+        }
+      }
+    },
+    "bad": {
+      "sounds": {
+        "ahhhh": {
+          "file": "sounds/bad/ahhhh.ogg",
+          "sha256": "a4dc532088922eaf66d8a3c97f3010e0ba1f2a2ad2995d4f0bcdee9cf7d7195b",
+          "bytes": 26817,
+          "durationMs": 2562,
+          "gifs": {
+            "just_end_it_all_fed_up": 3,
+            "cat_with_human_face": 2,
+            "folk_face_swap": 1
+          }
+        },
+        "bruh": {
+          "file": "sounds/bad/bruh.ogg",
+          "sha256": "a4dc3ad3a4cb5cc00c0780d625a443e8db1bfc9f1471ba06a15b5d7f14427e9c",
+          "bytes": 8803,
+          "durationMs": 520,
+          "gifs": {
+            "the_penguins_of_madagascar_seriously": 3,
+            "the_rock_confia": 2,
+            "cat_with_human_face": 1
+          }
+        },
+        "get_out_meme": {
+          "file": "sounds/bad/get_out_meme.ogg",
+          "sha256": "a7ea76a596323f11a98f36fa88b4cbaac0d23dad64a30b8a24137ac9d5b1a76a",
+          "bytes": 12552,
+          "durationMs": 961,
+          "gifs": {
+            "the_rock_confia": 3,
+            "the_penguins_of_madagascar_seriously": 2,
+            "king_mic_drop": 1
+          }
+        },
+        "oh_my_god_meme": {
+          "file": "sounds/bad/oh_my_god_meme.ogg",
+          "sha256": "f988c96e310bbac88a5ff5622d7e95f343dd43765101a99ca53c46aa8a63db1f",
+          "bytes": 21927,
+          "durationMs": 1637,
+          "gifs": {
+            "cat_with_human_face": 3,
+            "folk_face_swap": 2,
+            "explosion_aura": 1
+          }
+        },
+        "snore_mimimimimimi": {
+          "file": "sounds/bad/snore_mimimimimimi.ogg",
+          "sha256": "318aa6bade6afca238a8256b9679d3cf590219a69e04cbf4ad36a13b477d193d",
+          "bytes": 54126,
+          "durationMs": 4781,
+          "gifs": {
+            "just_end_it_all_fed_up": 3,
+            "the_penguins_of_madagascar_seriously": 1,
+            "folk_face_swap": 1
+          }
+        },
+        "taco_bell_gong": {
+          "file": "sounds/bad/taco_bell_gong.ogg",
+          "sha256": "edf3a42c771e4360c5517a8f8ce3b756856f23bb2b81cdc799df182f13f311f3",
+          "bytes": 20138,
+          "durationMs": 1703,
+          "gifs": {
+            "explosion_aura": 3,
+            "king_mic_drop": 2
+          }
+        },
+        "vine_boom": {
+          "file": "sounds/bad/vine_boom.ogg",
+          "sha256": "ae4731842e2117ed9266687b42d8b4b9d78e3b5e51ffeb31f25b7a3f5e1d08a1",
+          "bytes": 11740,
+          "durationMs": 871,
+          "gifs": {
+            "the_rock_confia": 3,
+            "explosion_aura": 2,
+            "king_mic_drop": 1
+          }
+        },
+        "wrong_answer_meme": {
+          "file": "sounds/bad/wrong_answer_meme.ogg",
+          "sha256": "161f7fce3da78f913ee588c9dd0d45bcceb339ba0985f0420f5257c1303e327f",
+          "bytes": 12703,
+          "durationMs": 1043,
+          "gifs": {
+            "the_penguins_of_madagascar_seriously": 3,
+            "the_rock_confia": 2,
+            "folk_face_swap": 1
+          }
+        }
+      },
+      "gifs": {
+        "cat_with_human_face": {
+          "file": "gifs/bad/cat_with_human_face.gif",
+          "sha256": "1ce75f0bf46c679a790b9a43cdbd15f845657dae3c63830f3aa534d66d48a932",
+          "bytes": 714210,
+          "width": 150,
+          "height": 200,
+          "durationMs": 4400
+        },
+        "explosion_aura": {
+          "file": "gifs/bad/explosion_aura.gif",
+          "sha256": "c951da55bca582896a3bc7401ce9e26dfd3959b7811c13da0ef16956ee537609",
+          "bytes": 989157,
+          "width": 200,
+          "height": 150,
+          "durationMs": 3270
+        },
+        "folk_face_swap": {
+          "file": "gifs/bad/folk_face_swap.gif",
+          "sha256": "2a248a94c8a180048850950bd5030a14820e99a0a368eda9c910b52ac3593426",
+          "bytes": 94313,
+          "width": 200,
+          "height": 196,
+          "durationMs": 740
+        },
+        "just_end_it_all_fed_up": {
+          "file": "gifs/bad/just_end_it_all_fed_up.gif",
+          "sha256": "98a3b8cc1cb2ef8d1a4d999fc38eaccf870867c4db0d6bce7812467f88514c4b",
+          "bytes": 743490,
+          "width": 200,
+          "height": 200,
+          "durationMs": 2670
+        },
+        "king_mic_drop": {
+          "file": "gifs/bad/king_mic_drop.gif",
+          "sha256": "3a2bb09498bbd1c46afdecd7d6406a52bd7bf9d693b174138a8ac34dbc0396cf",
+          "bytes": 393840,
+          "width": 200,
+          "height": 200,
+          "durationMs": 1340
+        },
+        "the_penguins_of_madagascar_seriously": {
+          "file": "gifs/bad/the_penguins_of_madagascar_seriously.gif",
+          "sha256": "f4d9adaad21b38430bd208209789a005419ff83c4acbfe2e6ad491fbc3aa247d",
+          "bytes": 257930,
+          "width": 200,
+          "height": 200,
+          "durationMs": 1200
+        },
+        "the_rock_confia": {
+          "file": "gifs/bad/the_rock_confia.gif",
+          "sha256": "88c7a578f919b76dee0e26b91144349a2f8e32c8fdaf93d9dcda40edd04b6f18",
+          "bytes": 1287054,
+          "width": 200,
+          "height": 196,
+          "durationMs": 4400
+        }
+      }
+    },
+    "good": {
+      "sounds": {
+        "ahh_almost_almost": {
+          "file": "sounds/good/ahh_almost_almost.ogg",
+          "sha256": "a18d5921a25cf53da0a5bc2b0265223a54d2f7cb135ea11856af76114f71220e",
+          "bytes": 45618,
+          "durationMs": 4374,
+          "gifs": {
+            "happy_speed": 3,
+            "clapping_applause": 2,
+            "big_smile_cheesing": 1
+          }
+        },
+        "android_beep": {
+          "file": "sounds/good/android_beep.ogg",
+          "sha256": "4d7a518f54548054d112aa0fb87c58df6c4d57c1812c6d0318e211f10854767c",
+          "bytes": 20860,
+          "durationMs": 1706,
+          "gifs": {
+            "happy_skeleton": 3,
+            "big_smile_cheesing": 2,
+            "clapping_applause": 1
+          }
+        },
+        "baby_laughing_meme": {
+          "file": "sounds/good/baby_laughing_meme.ogg",
+          "sha256": "1838a585e62a4483356f549d7290ccbded07e5dd9beaf1185311058563576cb6",
+          "bytes": 55260,
+          "durationMs": 5990,
+          "gifs": {
+            "big_smile_cheesing": 3,
+            "happy_speed": 2,
+            "clapping_applause": 1
+          }
+        },
+        "dry_fart": {
+          "file": "sounds/good/dry_fart.ogg",
+          "sha256": "0435218c7bf3366d05c77bfa1c1f991bfe6bc44b6dbc19305adb3a6c80abb0d6",
+          "bytes": 5881,
+          "durationMs": 212,
+          "gifs": {
+            "happy_skeleton": 3,
+            "big_smile_cheesing": 2
+          }
+        }
+      },
+      "gifs": {
+        "big_smile_cheesing": {
+          "file": "gifs/good/big_smile_cheesing.gif",
+          "sha256": "ae857d80b8ac9ffe7dee08b54fe017aa48e5c40b85f3c05b72ab464745e80da0",
+          "bytes": 375601,
+          "width": 148,
+          "height": 200,
+          "durationMs": 3400
+        },
+        "clapping_applause": {
+          "file": "gifs/good/clapping_applause.gif",
+          "sha256": "e2c4f88727c5d3254505a168d4b59d83ca7403ba61e0459680045158acfdb56e",
+          "bytes": 518424,
+          "width": 200,
+          "height": 136,
+          "durationMs": 2670
+        },
+        "happy_skeleton": {
+          "file": "gifs/good/happy_skeleton.gif",
+          "sha256": "5729b4045afd3ab0d12037a52317a3d4e5cdb0022c6b48ce3e94f22d541fb664",
+          "bytes": 309200,
+          "width": 215,
+          "height": 194,
+          "durationMs": 1340
+        },
+        "happy_speed": {
+          "file": "gifs/good/happy_speed.gif",
+          "sha256": "bbb7d24f5cc7e2574e04e40104dc08285551f55a614a2ac7c3f06db3dc19c033",
+          "bytes": 1307618,
+          "width": 222,
+          "height": 222,
+          "durationMs": 3540
+        }
+      }
+    },
+    "great": {
+      "sounds": {
+        "happy_happy_happy": {
+          "file": "sounds/great/happy_happy_happy.ogg",
+          "sha256": "c465d324cfd9064760defc07d78a3a967959a9714fade4b0eadd9da161f2a9e3",
+          "bytes": 89850,
+          "durationMs": 7526,
+          "gifs": {
+            "freak_cat_meme": 3,
+            "cracking_up_lol": 2,
+            "art_aura": 1
+          }
+        },
+        "he_he_he_ha": {
+          "file": "sounds/great/he_he_he_ha.ogg",
+          "sha256": "fea31de05d68616774d482174d2692b2b12d3087059187e8102caf3debadd208",
+          "bytes": 12771,
+          "durationMs": 912,
+          "gifs": {
+            "cracking_up_lol": 3,
+            "freak_cat_meme": 2
+          }
+        },
+        "sigma": {
+          "file": "sounds/great/sigma.ogg",
+          "sha256": "df7b6c391b31183fa4645b4a4c006c3a28c3bf8073250ab208dd22938b6d42b5",
+          "bytes": 183134,
+          "durationMs": 18520,
+          "gifs": {
+            "patrick_bateman_man": 4,
+            "art_aura": 3
+          }
+        }
+      },
+      "gifs": {
+        "art_aura": {
+          "file": "gifs/great/art_aura.gif",
+          "sha256": "219ebb39f39786af98e32a023df20771996895812687c30cf69f73edf22be140",
+          "bytes": 889009,
+          "width": 200,
+          "height": 200,
+          "durationMs": 1670
+        },
+        "cracking_up_lol": {
+          "file": "gifs/great/cracking_up_lol.gif",
+          "sha256": "f0aaa25c39a03a6c5b023afb0adc73b5a8619d2e1990676777eb4b1dd853cf5b",
+          "bytes": 564968,
+          "width": 200,
+          "height": 156,
+          "durationMs": 2740
+        },
+        "freak_cat_meme": {
+          "file": "gifs/great/freak_cat_meme.gif",
+          "sha256": "e2aeceb74977a1ca0bb4d00f2aac020ecb079f9da14001278ed1b648c1533b02",
+          "bytes": 2165425,
+          "width": 152,
+          "height": 200,
+          "durationMs": 6340
+        },
+        "patrick_bateman_man": {
+          "file": "gifs/great/patrick_bateman_man.gif",
+          "sha256": "790184b5a026acedda2ed6e8f319fb7466b630ae8a5f3d8024e5fad946e56918",
+          "bytes": 1343231,
+          "width": 200,
+          "height": 198,
+          "durationMs": 3470
+        }
+      }
+    }
+  }
+}
